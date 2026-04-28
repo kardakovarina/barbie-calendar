@@ -1,0 +1,17 @@
+{
+  "name": "Barbie Calendar",
+  "short_name": "Calendar",
+  "description": "Персональный календарь-трекер",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFF7FA",
+  "theme_color": "#E8AFCF",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
